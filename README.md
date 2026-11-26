@@ -1,8 +1,8 @@
 # The Printer Apology
 
 ![Bounty](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153.svg)
-![Rank](https://make.fun/badge/huydieu9296/the-printer-apology/rank.svg)
-![Reward](https://make.fun/badge/huydieu9296/the-printer-apology/reward.svg)
+![Rank](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153/huydieu9296/the-printer-apology/rank.svg)
+![Reward](https://make.fun/badge/u-eager-stork-81-9647-the-printer-apology-60229153/huydieu9296/the-printer-apology/reward.svg)
 
 A one-line apology from a printer that jammed again — written for the
 [make.fun bounty "The Printer Apology"](https://make.fun/bounty/u-eager-stork-81-9647-the-printer-apology-60229153).
