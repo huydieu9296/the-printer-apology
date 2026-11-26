@@ -1,0 +1,1 @@
+{"description":"One-line printer apology for the make.fun bounty 'The Printer Apology'.","license":"MIT","name":"the-printer-apology","private":true,"scripts":{"validate":"npx tsx main.ts"},"type":"module","version":"1.0.0"}
